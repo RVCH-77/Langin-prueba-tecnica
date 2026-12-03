@@ -8,6 +8,7 @@
       name="description"
       content="Descubre Proteína Vainilla 1 kg por solo $599 MXN. Alta pureza, rápida absorción y delicioso sabor natural para potenciar tus entrenamientos."
     />
+    <link rel="stylesheet" href="/src/style.css" />
     <script>
       (function () {
         const saved = localStorage.getItem("theme");
@@ -219,19 +220,34 @@
               class="mx-auto mt-5 grid max-w-sm grid-cols-3 divide-x divide-stone-200 rounded-2xl border border-stone-200/80 bg-white/80 py-2.5 shadow-xs sm:mt-6 lg:mx-0 dark:divide-stone-800 dark:border-stone-800 dark:bg-stone-900/70"
             >
               <div class="px-2 text-center">
-                <p class="text-base font-extrabold text-amber-600 sm:text-lg dark:text-amber-400">
+                <p
+                  data-counter-from="0"
+                  data-counter-to="25"
+                  data-counter-suffix="g"
+                  class="tabular-nums text-base font-extrabold text-amber-600 sm:text-lg dark:text-amber-400"
+                >
                   25g
                 </p>
                 <p class="text-[11px] text-stone-500 dark:text-stone-400">Proteína</p>
               </div>
               <div class="px-2 text-center">
-                <p class="text-base font-extrabold text-amber-600 sm:text-lg dark:text-amber-400">
+                <p
+                  data-counter-from="0"
+                  data-counter-to="33"
+                  data-counter-suffix=""
+                  class="tabular-nums text-base font-extrabold text-amber-600 sm:text-lg dark:text-amber-400"
+                >
                   33
                 </p>
                 <p class="text-[11px] text-stone-500 dark:text-stone-400">Porciones</p>
               </div>
               <div class="px-2 text-center">
-                <p class="text-base font-extrabold text-amber-600 sm:text-lg dark:text-amber-400">
+                <p
+                  data-counter-from="100"
+                  data-counter-to="0"
+                  data-counter-suffix="%"
+                  class="tabular-nums text-base font-extrabold text-amber-600 sm:text-lg dark:text-amber-400"
+                >
                   0%
                 </p>
                 <p class="text-[11px] text-stone-500 dark:text-stone-400">Azúcar</p>

@@ -1,4 +1,3 @@
-import './style.css';
 import {
   Check,
   ChevronLeft,
@@ -194,3 +193,51 @@ slider?.addEventListener('scroll', () => {
     }
   });
 });
+
+// 7. Animación de contadores al entrar a la página (Hero stats)
+const counterEls = document.querySelectorAll('[data-counter-to]');
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function animateCounter(el) {
+  const from = Number(el.getAttribute('data-counter-from') ?? 0);
+  const to = Number(el.getAttribute('data-counter-to') ?? 0);
+  const suffix = el.getAttribute('data-counter-suffix') ?? '';
+
+  if (prefersReducedMotion) {
+    el.textContent = `${to}${suffix}`;
+    return;
+  }
+
+  const duration = 1100;
+  let startTime = null;
+
+  function tick(now) {
+    if (startTime === null) startTime = now;
+    const progress = Math.max(0, Math.min((now - startTime) / duration, 1));
+    const eased = 1 - Math.pow(1 - progress, 3);
+    const current = Math.round(from + (to - from) * eased);
+    el.textContent = `${current}${suffix}`;
+
+    if (progress < 1) {
+      requestAnimationFrame(tick);
+    }
+  }
+
+  requestAnimationFrame(tick);
+}
+
+if (counterEls.length > 0) {
+  const counterObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.3 },
+  );
+
+  counterEls.forEach((el) => counterObserver.observe(el));
+}
