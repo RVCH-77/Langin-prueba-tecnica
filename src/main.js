@@ -1,4 +1,29 @@
 import './style.css';
+import {
+  Check,
+  createIcons,
+  Dumbbell,
+  Leaf,
+  Menu,
+  Send,
+  ShoppingCart,
+  X,
+  Zap,
+} from 'lucide';
+
+// 0. Inicializar íconos de Lucide (tree-shaking: solo los íconos usados)
+createIcons({
+  icons: {
+    Check,
+    Dumbbell,
+    Leaf,
+    Menu,
+    Send,
+    ShoppingCart,
+    X,
+    Zap,
+  },
+});
 
 // 1. Año actual dinámico en el footer
 const yearEl = document.querySelector('#current-year');
@@ -32,12 +57,13 @@ mobileLinks.forEach((link) => {
 
 // 3. Modo oscuro (Tailwind dark:)
 const themeToggle = document.querySelector('#theme-toggle');
-const themeIcon = document.querySelector('#theme-icon');
+const themeIconMoon = document.querySelector('#theme-icon-moon');
+const themeIconSun = document.querySelector('#theme-icon-sun');
 
 function syncThemeIcon() {
-  if (!themeIcon) return;
   const isDark = document.documentElement.classList.contains('dark');
-  themeIcon.textContent = isDark ? '☀️' : '🌙';
+  themeIconMoon?.classList.toggle('hidden', isDark);
+  themeIconSun?.classList.toggle('hidden', !isDark);
 }
 
 syncThemeIcon();
