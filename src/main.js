@@ -242,3 +242,34 @@ if (counterEls.length > 0) {
 
   counterEls.forEach((el) => counterObserver.observe(el));
 }
+
+// 8. Aparición elegante dígito por dígito para el precio ($599)
+const priceRevealEl = document.querySelector('[data-price-reveal]');
+if (priceRevealEl) {
+  const text = priceRevealEl.getAttribute('data-price-reveal') ?? priceRevealEl.textContent ?? '';
+  if (!prefersReducedMotion && text.length > 0) {
+    priceRevealEl.textContent = '';
+    const chars = Array.from(text).map((char, index) => {
+      const span = document.createElement('span');
+      span.className = 'price-char';
+      span.style.transitionDelay = `${index * 180}ms`;
+      span.textContent = char;
+      priceRevealEl.appendChild(span);
+      return span;
+    });
+
+    const priceObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            chars.forEach((span) => span.classList.add('is-visible'));
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.4 },
+    );
+
+    priceObserver.observe(priceRevealEl);
+  }
+}
