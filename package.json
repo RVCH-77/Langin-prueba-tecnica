@@ -14,8 +14,8 @@
     "vite-plugin-pwa": "^1.1.0",
     "workbox-window": "^7.4.0"
   },
-  "resolutions": {
-    "sharp": "^0.33.5",
-    "sharp-ico": "^0.1.5"
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   }
 }
