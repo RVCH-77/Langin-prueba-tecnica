@@ -41,15 +41,15 @@ El objetivo es construir una interfaz limpia, accesible, optimizada para SEO bá
 
 Lista de verificación de los requerimientos obligatorios de la prueba técnica:
 
-- [ ] **Header:** Logo en texto y menú con 3 enlaces dentro de `<nav>`. En móvil, menú colapsable mediante botón hamburguesa.
-- [ ] **Hero:** Título principal (`<h1>`), subtítulo descriptivo, imagen del producto (placeholder o recurso gráfico) y botón CTA `"Comprar ahora"`.
-- [ ] **Sección de beneficios:** 3 tarjetas con ícono o emoji, título y texto descriptivo (`1` columna en móvil, `3` columnas en escritorio).
-- [ ] **Precio y CTA:** Muestra el precio (`$599 MXN`) y un botón que, al hacer clic, abre un mensaje o modal simple con JavaScript (`"Producto agregado al carrito"`).
-- [ ] **Formulario de contacto:** Campos de nombre, correo y mensaje con validación nativa HTML5 (`required`, `type="email"`).
-- [ ] **Footer:** Año actual generado dinámicamente con JavaScript y enlaces a redes sociales.
-- [ ] **SEO básico:** `<title>`, `<meta name="description">`, `lang="es"`, un único `<h1>` y atributo `alt` en todas las imágenes.
-- [ ] **Responsive:** Correcta visualización en `375 px` (celular) y `1280 px` (escritorio).
-- [ ] **Git:** Mínimo 3 commits con mensajes descriptivos.
+- [x] **Header:** Logo en texto y menú con 3 enlaces dentro de `<nav>`. En móvil, menú colapsable mediante botón hamburguesa.
+- [x] **Hero:** Título principal (`<h1>`), subtítulo descriptivo, imagen del producto (placeholder o recurso gráfico) y botón CTA `"Comprar ahora"`.
+- [x] **Sección de beneficios:** 3 tarjetas con ícono o emoji, título y texto descriptivo (`1` columna en móvil, `3` columnas en escritorio).
+- [x] **Precio y CTA:** Muestra el precio (`$599 MXN`) y un botón que, al hacer clic, abre un mensaje o modal simple con JavaScript (`"Producto agregado al carrito"`).
+- [x] **Formulario de contacto:** Campos de nombre, correo y mensaje con validación nativa HTML5 (`required`, `type="email"`).
+- [x] **Footer:** Año actual generado dinámicamente con JavaScript y enlaces a redes sociales.
+- [x] **SEO básico:** `<title>`, `<meta name="description">`, `lang="es"`, un único `<h1>` y atributo `alt` en todas las imágenes.
+- [x] **Responsive:** Correcta visualización en `375 px` (celular) y `1280 px` (escritorio).
+- [x] **Git:** Mínimo 3 commits con mensajes descriptivos.
 
 ---
 
@@ -57,9 +57,9 @@ Lista de verificación de los requerimientos obligatorios de la prueba técnica:
 
 Mejoras adicionales contempladas para enriquecer la experiencia de usuario:
 
-- [ ] Animaciones suaves en estado `hover` de botones y tarjetas.
-- [ ] Botón flotante de WhatsApp.
-- [ ] Soporte de modo oscuro con utilidades `dark:` de Tailwind CSS.
+- [x] Animaciones suaves en estado `hover` de botones y tarjetas.
+- [x] Botón flotante de WhatsApp.
+- [x] Soporte de modo oscuro con utilidades `dark:` de Tailwind CSS.
 - [ ] Publicación en producción (GitHub Pages, Netlify o Vercel).
 
 ---
