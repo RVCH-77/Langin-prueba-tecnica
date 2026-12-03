@@ -245,10 +245,14 @@
             </p>
           </div>
 
-          <!-- 1 columna en móvil, 3 en escritorio -->
-          <div class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3 lg:gap-8">
+          <!-- Carrusel deslizable en móvil (1 tarjeta visible) y 3 columnas en escritorio -->
+          <div
+            id="beneficios-slider"
+            class="mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-2 [scrollbar-width:none] md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:pb-0 lg:gap-8 [&::-webkit-scrollbar]:hidden"
+          >
             <article
-              class="rounded-2xl border border-stone-200 bg-stone-50 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-amber-400 hover:shadow-lg dark:border-stone-800 dark:bg-stone-900 dark:hover:border-amber-500/60"
+              data-slide="0"
+              class="w-full shrink-0 snap-center rounded-2xl border border-stone-200 bg-stone-50 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-amber-400 hover:shadow-lg md:w-auto dark:border-stone-800 dark:bg-stone-900 dark:hover:border-amber-500/60"
             >
               <div
                 class="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-600 dark:bg-amber-900/40 dark:text-amber-400"
@@ -268,7 +272,8 @@
             </article>
 
             <article
-              class="rounded-2xl border border-stone-200 bg-stone-50 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-amber-400 hover:shadow-lg dark:border-stone-800 dark:bg-stone-900 dark:hover:border-amber-500/60"
+              data-slide="1"
+              class="w-full shrink-0 snap-center rounded-2xl border border-stone-200 bg-stone-50 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-amber-400 hover:shadow-lg md:w-auto dark:border-stone-800 dark:bg-stone-900 dark:hover:border-amber-500/60"
             >
               <div
                 class="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-600 dark:bg-amber-900/40 dark:text-amber-400"
@@ -288,7 +293,8 @@
             </article>
 
             <article
-              class="rounded-2xl border border-stone-200 bg-stone-50 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-amber-400 hover:shadow-lg dark:border-stone-800 dark:bg-stone-900 dark:hover:border-amber-500/60"
+              data-slide="2"
+              class="w-full shrink-0 snap-center rounded-2xl border border-stone-200 bg-stone-50 p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-amber-400 hover:shadow-lg md:w-auto dark:border-stone-800 dark:bg-stone-900 dark:hover:border-amber-500/60"
             >
               <div
                 class="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-600 dark:bg-amber-900/40 dark:text-amber-400"
@@ -306,6 +312,55 @@
                 sabor cremoso y ligero en licuados, avena o hotcakes.
               </p>
             </article>
+          </div>
+
+          <!-- Controles del carrusel (solo móvil) -->
+          <div class="mt-6 flex items-center justify-center gap-4 md:hidden">
+            <button
+              id="slider-prev"
+              type="button"
+              aria-label="Beneficio anterior"
+              class="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-stone-300 bg-white text-stone-700 shadow-xs transition-colors hover:border-amber-500 hover:text-amber-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200 dark:hover:border-amber-400 dark:hover:text-amber-400"
+            >
+              <i data-lucide="chevron-left" class="h-5 w-5" aria-hidden="true"></i>
+            </button>
+
+            <div
+              class="flex items-center gap-2"
+              role="tablist"
+              aria-label="Indicadores de beneficios"
+            >
+              <button
+                type="button"
+                data-dot="0"
+                aria-label="Ver beneficio 1"
+                aria-current="true"
+                class="slider-dot h-2.5 w-6 cursor-pointer rounded-full bg-amber-600 transition-all duration-300 dark:bg-amber-400"
+              ></button>
+              <button
+                type="button"
+                data-dot="1"
+                aria-label="Ver beneficio 2"
+                aria-current="false"
+                class="slider-dot h-2.5 w-2.5 cursor-pointer rounded-full bg-stone-300 transition-all duration-300 dark:bg-stone-700"
+              ></button>
+              <button
+                type="button"
+                data-dot="2"
+                aria-label="Ver beneficio 3"
+                aria-current="false"
+                class="slider-dot h-2.5 w-2.5 cursor-pointer rounded-full bg-stone-300 transition-all duration-300 dark:bg-stone-700"
+              ></button>
+            </div>
+
+            <button
+              id="slider-next"
+              type="button"
+              aria-label="Siguiente beneficio"
+              class="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-stone-300 bg-white text-stone-700 shadow-xs transition-colors hover:border-amber-500 hover:text-amber-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200 dark:hover:border-amber-400 dark:hover:text-amber-400"
+            >
+              <i data-lucide="chevron-right" class="h-5 w-5" aria-hidden="true"></i>
+            </button>
           </div>
         </div>
       </section>
