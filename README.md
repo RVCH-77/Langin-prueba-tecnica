@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💪 Proteína Vainilla 1 kg — Landing Page ✨
+# Proteína Vainilla 1 kg — Landing Page
 
 ---
 
@@ -29,7 +29,7 @@
 
 </div>
 
-## 📋 Descripción del Proyecto
+## Descripción del Proyecto
 
 Este proyecto consiste en la maquetación e implementación de una **landing page** para un producto ficticio: **Proteína Vainilla 1 kg** con un precio de **$599 MXN**.
 
@@ -37,43 +37,43 @@ El objetivo es construir una interfaz limpia, accesible, optimizada para SEO bá
 
 ---
 
-## ✅ Requisitos
+## Requisitos
 
 Lista de verificación de los requerimientos obligatorios de la prueba técnica:
 
-- [x] **Header:** Logo en texto y menú con 3 enlaces dentro de `<nav>`. En móvil, menú colapsable mediante botón hamburguesa.
-- [x] **Hero:** Título principal (`<h1>`), subtítulo descriptivo, imagen del producto (placeholder o recurso gráfico) y botón CTA `"Comprar ahora"`.
-- [x] **Sección de beneficios:** 3 tarjetas con ícono o emoji, título y texto descriptivo (`1` columna en móvil, `3` columnas en escritorio).
-- [x] **Precio y CTA:** Muestra el precio (`$599 MXN`) y un botón que, al hacer clic, abre un mensaje o modal simple con JavaScript (`"Producto agregado al carrito"`).
-- [x] **Formulario de contacto:** Campos de nombre, correo y mensaje con validación nativa HTML5 (`required`, `type="email"`).
-- [x] **Footer:** Año actual generado dinámicamente con JavaScript y enlaces a redes sociales.
-- [x] **SEO básico:** `<title>`, `<meta name="description">`, `lang="es"`, un único `<h1>` y atributo `alt` en todas las imágenes.
-- [x] **Responsive:** Correcta visualización en `375 px` (celular) y `1280 px` (escritorio).
-- [x] **Git:** Mínimo 3 commits con mensajes descriptivos.
+- [ ] **Header:** Logo en texto y menú con 3 enlaces dentro de `<nav>`. En móvil, menú colapsable mediante botón hamburguesa.
+- [ ] **Hero:** Título principal (`<h1>`), subtítulo descriptivo, imagen del producto (placeholder o recurso gráfico) y botón CTA `"Comprar ahora"`.
+- [ ] **Sección de beneficios:** 3 tarjetas con ícono o emoji, título y texto descriptivo (`1` columna en móvil, `3` columnas en escritorio).
+- [ ] **Precio y CTA:** Muestra el precio (`$599 MXN`) y un botón que, al hacer clic, abre un mensaje o modal simple con JavaScript (`"Producto agregado al carrito"`).
+- [ ] **Formulario de contacto:** Campos de nombre, correo y mensaje con validación nativa HTML5 (`required`, `type="email"`).
+- [ ] **Footer:** Año actual generado dinámicamente con JavaScript y enlaces a redes sociales.
+- [ ] **SEO básico:** `<title>`, `<meta name="description">`, `lang="es"`, un único `<h1>` y atributo `alt` en todas las imágenes.
+- [ ] **Responsive:** Correcta visualización en `375 px` (celular) y `1280 px` (escritorio).
+- [ ] **Git:** Mínimo 3 commits con mensajes descriptivos.
 
 ---
 
-## ✨ Extras (Opcionales)
+## Extras (Opcionales)
 
 Mejoras adicionales contempladas para enriquecer la experiencia de usuario:
 
-- [x] Animaciones suaves en estado `hover` de botones y tarjetas.
-- [x] Botón flotante de WhatsApp.
-- [x] Soporte de modo oscuro con utilidades `dark:` de Tailwind CSS.
+- [ ] Animaciones suaves en estado `hover` de botones y tarjetas.
+- [ ] Botón flotante de WhatsApp.
+- [ ] Soporte de modo oscuro con utilidades `dark:` de Tailwind CSS.
 - [ ] Publicación en producción (GitHub Pages, Netlify o Vercel).
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
-| Tecnología | Versión / Herramienta | Propósito |
-| :--- | :--- | :--- |
-| **HTML5** | Semántico (`lang="es"`) | Estructura accesible y SEO básico |
-| **Tailwind CSS** | v4 (CDN o integración Vite) | Maquetación utility-first, responsive y modo oscuro |
-| **JavaScript** | Vanilla (ES6+) | Menú móvil, modal del carrito, año dinámico y dark mode |
-| **Vite** | `^7.1.9` | Entorno de desarrollo rápido y empaquetado de producción |
-| **PWA** | `vite-plugin-pwa` | Capacidades progresivas y manifiesto web |
-| **Gestor de paquetes** | `pnpm` | Administración eficiente de dependencias |
+| Tecnología             | Versión / Herramienta       | Propósito                                                |
+| :--------------------- | :-------------------------- | :------------------------------------------------------- |
+| **HTML5**              | Semántico (`lang="es"`)     | Estructura accesible y SEO básico                        |
+| **Tailwind CSS**       | v4 (CDN o integración Vite) | Maquetación utility-first, responsive y modo oscuro      |
+| **JavaScript**         | Vanilla (ES6+)              | Menú móvil, modal del carrito, año dinámico y dark mode  |
+| **Vite**               | `^7.1.9`                    | Entorno de desarrollo rápido y empaquetado de producción |
+| **PWA**                | `vite-plugin-pwa`           | Capacidades progresivas y manifiesto web                 |
+| **Gestor de paquetes** | `pnpm`                      | Administración eficiente de dependencias                 |
 
 ---
 
@@ -107,22 +107,26 @@ Landing-prueba/
 ### Pasos
 
 1. **Clonar el repositorio:**
+
    ```bash
    git clone <URL_DEL_REPOSITORIO>
    cd Landing-prueba
    ```
 
 2. **Instalar dependencias:**
+
    ```bash
    pnpm install
    ```
 
 3. **Ejecutar en modo desarrollo:**
+
    ```bash
    pnpm dev
    ```
 
 4. **Compilar para producción:**
+
    ```bash
    pnpm build
    ```
