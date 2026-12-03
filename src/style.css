@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./css/animations.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -6,18 +7,4 @@
   html {
     scroll-behavior: smooth;
   }
-}
-
-.price-char {
-  display: inline-block;
-  opacity: 0;
-  transform: translateY(16px);
-  transition:
-    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.price-char.is-visible {
-  opacity: 1;
-  transform: translateY(0);
 }
