@@ -81,18 +81,29 @@ Mejoras adicionales contempladas para enriquecer la experiencia de usuario:
 
 ```text
 Landing-prueba/
-├── public/                 # Recursos estáticos públicos
+├── public/
+│   ├── images/
+│   │   └── proteina-vainilla.png  # Imagen del producto
+│   └── favicon.svg
 ├── src/
-│   ├── css/                # Hojas de estilo adicionales / configuración Tailwind
-│   ├── js/                 # Lógica modular (menú móvil, modal, tema oscuro, footer)
-│   ├── main.js             # Punto de entrada principal
-│   ├── pwa.js              # Registro y manejo de PWA
-│   └── style.css           # Estilos base
-├── index.html              # Documento principal de la landing page
-├── package.json            # Scripts y dependencias del proyecto
-├── pwa-assets.config.js    # Configuración de assets PWA
-├── vite.config.js          # Configuración de Vite y VitePWA
-└── README.md               # Documentación estandarizada del proyecto
+│   ├── css/
+│   │   └── animations.css         # Animación dígito por dígito del precio
+│   ├── js/
+│   │   ├── animations.js          # Contadores del Hero y aparición del precio
+│   │   ├── benefitsSlider.js      # Carrusel deslizable de beneficios en móvil
+│   │   ├── cartModal.js           # Modal "Producto agregado al carrito"
+│   │   ├── contactForm.js         # Validación y envío del formulario
+│   │   ├── footer.js              # Año dinámico en el footer
+│   │   ├── icons.js               # Inicialización selectiva de Lucide
+│   │   └── navigation.js          # Menú hamburguesa y modo oscuro
+│   ├── main.js                    # Punto de entrada principal
+│   ├── pwa.js                     # Registro y manejo de PWA
+│   └── style.css                  # Estilos base y configuración Tailwind v4
+├── index.html                     # Documento principal de la landing page
+├── package.json                   # Scripts y dependencias del proyecto
+├── pwa-assets.config.js           # Configuración de assets PWA
+├── vite.config.js                 # Configuración de Vite, Tailwind y VitePWA
+└── README.md                      # Documentación estandarizada del proyecto
 ```
 
 ---
