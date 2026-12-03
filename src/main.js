@@ -201,14 +201,15 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
 function animateCounter(el) {
   const from = Number(el.getAttribute('data-counter-from') ?? 0);
   const to = Number(el.getAttribute('data-counter-to') ?? 0);
+  const prefix = el.getAttribute('data-counter-prefix') ?? '';
   const suffix = el.getAttribute('data-counter-suffix') ?? '';
+  const duration = Number(el.getAttribute('data-counter-duration') ?? 1100);
 
   if (prefersReducedMotion) {
-    el.textContent = `${to}${suffix}`;
+    el.textContent = `${prefix}${to}${suffix}`;
     return;
   }
 
-  const duration = 1100;
   let startTime = null;
 
   function tick(now) {
@@ -216,7 +217,7 @@ function animateCounter(el) {
     const progress = Math.max(0, Math.min((now - startTime) / duration, 1));
     const eased = 1 - Math.pow(1 - progress, 3);
     const current = Math.round(from + (to - from) * eased);
-    el.textContent = `${current}${suffix}`;
+    el.textContent = `${prefix}${current}${suffix}`;
 
     if (progress < 1) {
       requestAnimationFrame(tick);
